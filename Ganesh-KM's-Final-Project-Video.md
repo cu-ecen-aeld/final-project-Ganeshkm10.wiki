@@ -6,6 +6,9 @@ This page provides an overview of Ganesh KM's contribution to the AESD Final Pro
 See 
 
 The video demonstrates:
+* project overview
+* Block diagram
+* My contributions, Challenges and Key learnings
 * GPS Sensor communication using a Custom UART driver
 * Accelerometer communication over I2C
 * Crash Detection and Notification to ThingSpeak Server and Generation of alert emails.
