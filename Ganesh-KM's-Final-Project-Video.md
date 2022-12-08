@@ -3,7 +3,7 @@
 This page provides an overview of Ganesh KM's contribution to the AESD Final Project Crash Detection and Notification system
 
 # Video Outline
-See [YouTube Link](https://www.youtube.com/watch?v=kkWCypcpJ_M&t=36s)
+See [YouTube Link](https://youtu.be/kkWCypcpJ_M)
 
 The video demonstrates:
 * project overview
